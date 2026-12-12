@@ -1,0 +1,13 @@
+{
+  "name": "Piano Inclinato",
+  "description": "",
+  "category": "mobile",
+  "compat": [
+    "mobile"
+  ],
+  "webxr": false,
+  "featured": false,
+  "added": "2026-12-12",
+  "file": "index.html",
+  "cover": "cover-1797086749150.jpg"
+}
