@@ -1,0 +1,14 @@
+{
+  "name": "Arknoid Vr",
+  "description": "",
+  "category": "pc",
+  "compat": [
+    "pc"
+  ],
+  "webxr": true,
+  "featured": false,
+  "added": "2026-12-12",
+  "file": "index.html",
+  "url": "https://giuseppevenere.altervista.org/vr/arkvrv3.html",
+  "cover": "cover-1797065230648.jpg"
+}
